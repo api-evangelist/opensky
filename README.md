@@ -87,13 +87,16 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Opensky Agentic Access](https://apis.io/agentic-access/opensky/opensky-agentic-access/)
+- [OpenSky Network Agentic Access](https://apis.io/agentic-access/opensky/opensky-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (6)
 
 The data models the API reads and writes.
 
 - [FlightObject](https://apis.io/schemas/opensky/flight-object/)
+- [FlightObject](https://apis.io/schemas/opensky/opensky-flight-object/)
+- [StateVectorResponse](https://apis.io/schemas/opensky/opensky-state-vector-response/)
+- [TrackResponse](https://apis.io/schemas/opensky/opensky-track-response/)
 - [StateVectorResponse](https://apis.io/schemas/opensky/state-vector-response/)
 - [TrackResponse](https://apis.io/schemas/opensky/track-response/)
 
@@ -118,32 +121,33 @@ Postman and Open Collection request collections.
 - [OpenSky Network REST Flights State Vectors API](https://apis.io/collections/opensky/open-opensky-state-vectors-api/)
 - [OpenSky Network REST Flights Tracks API](https://apis.io/collections/opensky/open-opensky-tracks-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [OpenSky Network — jsonschema rules](https://apis.io/rules/opensky/opensky-jsonschema-spectral-rules/)
+- [OpenSky Network API Rules](https://apis.io/rules/opensky/opensky-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Opensky Authentication](https://apis.io/security/opensky/opensky-authentication/)
-- [Opensky Domain Security](https://apis.io/security/opensky/opensky-domain-security/)
+- [OpenSky Network Authentication](https://apis.io/security/opensky/opensky-authentication/)
+- [OpenSky Network Domain Security](https://apis.io/security/opensky/opensky-domain-security/)
 
 #### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Opensky Rest Api](https://apis.io/plans/opensky/opensky-rest-api/)
-- [Opensky Trino Api](https://apis.io/plans/opensky/opensky-trino-api/)
+- [OpenSky Network Rest Api](https://apis.io/plans/opensky/opensky-rest-api/)
+- [OpenSky Network Trino Api](https://apis.io/plans/opensky/opensky-trino-api/)
 
 #### Rate limits (2)
 
 Published request limits.
 
-- [Opensky Rest Api](https://apis.io/rate-limits/opensky/opensky-rest-api/)
-- [Opensky Trino Api](https://apis.io/rate-limits/opensky/opensky-trino-api/)
+- [OpenSky Network Rest Api](https://apis.io/rate-limits/opensky/opensky-rest-api/)
+- [OpenSky Network Trino Api](https://apis.io/rate-limits/opensky/opensky-trino-api/)
 
 #### FinOps (1)
 
@@ -158,21 +162,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://opensky-network.org/)
 - [Documentation](https://openskynetwork.github.io/opensky-api/)
 - [Terms of service](https://opensky-network.org/about/terms-of-use)
+- [Privacy policy](https://opensky-network.org/about/privacy-policy)
+- [Status](https://status.opensky-network.org/)
 
 ## API Evangelist rating
 
-**Kin Score 31.5** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 34.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 57.3 |
+| Contract quality | 65.7 |
 | Contract governance | 9.8 |
-| Operational transparency | 13.2 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 26.2 |
-| Access clarity | 25.0 |
+| Access clarity | 36.2 |
 
-**Agent readiness 32.5** — agent-ready
+**Agent readiness 34.7** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -183,7 +189,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
 | Error Semantics | verified |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -195,8 +201,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/opensky/](https://apis.io/providers/opensky/).
 
